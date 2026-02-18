@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http = equiv ="X-UA-Compatible" content ="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&
+display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+    body{
+       
+        font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+        
+    } 
+    nav{display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 80px;
+    height: 70px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    }
+    nav ul {
+        display: flex;
+        justify-content: center;
+        
+
+    }
+    nav ul li{
+        list-style: none;
+        margin: 0 23px;
+    }
+
+    nav ul li a{
+        text-decoration: none;
+        color: white;
+        transition 0.3s ease;
+    }
+
+    nav ul li a:hover
+    {
+        color: aqua;
+        font-size: 1.20rem;
+    }
+    .left{
+        font-size: 1.5rem;
+        
+    }
+
+    .firstSection{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        margin: 70px 0;
+        margin-left: 20px;
+        
+        
+
+    }
+    .firstSection > div{
+
+        width: 50%;
+        margin: 30px 0;
+  
+
+    }
+
+    
+    .leftSection {
+        font-size: 1.0rem;
+        margin: 50px 0;
+        
+        
+        
+    }
+    .rightSection img{
+
+        height: auto;
+        width: 40%;
+        border-radius: 8px;
+        margin-left: 300px;
+        
+            
+    }
+    
+main hr {
+
+        border: 0;
+        background:brown;
+        height: 1.2px;
+        margin: 40px 84px;
+    }
+
+    .purple {
+        color: brown;
+    }
+    #element {
+        color:brown
+    }
+
+    .secondSection{
+         
+        max-width: 60vw;
+        margin: 40px;
+        
+
+    }
+
+    .secondSection h1{
+        font-size: 1.9rem;
+        margin-left: 30px;
+    }
+    .secondSection .grey{
+        margin-left:30px;
+        margin-top:10%;
+    }
+
+    .secondSection .box{
+        background: brown;
+        width: 90vw;   
+        height: 2px;
+        margin: 10px 10;
+        display: flex;
+        
+    }
+    .secondSection .vertical{
+        height: 90px;
+        width:1px;
+        background-color: white;
+        margin: 0 100px;
+    }
+
+    .vertical-title{
+        position: relative;
+        top:75px;
+        width: 200px; 
+    }
+
+    .vertical-desc{
+        position: relative;
+        top: 76px;
+        width: 200px;
+        font-size: 12px;
+        color: white;
+    }
+
+
+.skillsSection {
+    
+    max-width: 80vw;
+    margin: auto;
+    padding: 50px 0;
+}
+
+.skillsSection h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.skillsTable {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.skillsTable td {
+    border: 1px solid #ccc;
+    padding: 15px;
+    font-weight: 500;
+}
+
+.skillsTable tr:nth-child(even) {
+    background-color: #f5f5f5;
+    color: red;
+}
+
+.skillsTable td:hover {
+    background-color: #e0e0e0;
+    cursor: pointer;
+}
+
+.projectSection {
+    
+    max-width: 80vw;
+    margin: auto;
+    padding: 50px 0;
+}
+
+.projectSection h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.projectsTable {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.projectsTable td {
+    border: 1px solid #ccc;
+    padding: 15px;
+    font-weight: 500;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+    </style>
+
+</head>
+<body>
+    <header>
+        <nav>
+            <div class ="left">Digital Portfolio</div>
+            <div class ="right">
+                <ul>
+                    <li><a href ="#firstSection">Home</a></li>
+                    <li><a href ="#secondSection">About</a></li>
+                    <li><a href ="#thirdSection">Skills</a></li>
+                    <Li><a href ="#fourthSection">Projects</a></li>
+                    <Li><a href ="#firstSection">Contact Me</a></li>
+                </ul>  
+              </div>
+            </nav>
+    </header>
+
+    <main>
+        <section class ="firstSection", id="firstSection">
+            <div class="leftSection">
+                <i> Detail-Oriented and result-driven IT professional with extensive experience in handling Business Operations and Business System. <br><br>Skilled in analyzing and translating client requirements into effective system solutions, with proven expertise in domains such as Insurance, Finance and USA Health & Welfare.<br><br>Dedicated to enhancing skills in requirement analysis, system design, and testing to deliver exceptional quality and value to stakeholders. Committed to ensuring seamless application performance through robust testing methodologies and continuous improvement.<br><br>
+                    I also got an opportunities to work in NZ with Nando's as a team member and Furniture Outlet & Homeware as Digital Marketing Analyst which make me feel confident in working with NZ clients. Here, I got an opportunity to create 2 websites for the clients using WIX platform.<br><br>
+
+
+                I can prove my worth as a <span id="element"></span>
+            </div>
+            <div class ="rightSection">
+            <img src ='Abhishek_info.png' alt="">
+            
+            
+             </div>
+             
+            </section>
+                <hr>
+
+                
+            <section class ="secondSection", id="secondSection"> 
+                <span class = "grey">What I have done so far</span>
+                <h1>Work Experience</h1>
+                <div class ="box">
+                <div class = "vertical">
+                    <div class ="vertical-title">
+                        <B>Business Operation Analyst  (2005 -2009) </B>
+                    </div>
+                
+                <div class = "vertical-desc">
+                    • Managed and administered UK Pension policies, USA Mutual Funds, and UK/US Insurance operations, ensuring compliance with industry standards and delivering seamless policy administration. <br><br>
+                    • Played a pivotal role in a Six Sigma project, relocating to the United Kingdom for comprehensive training at Unisys on processes previously unachievable in India. Acquired in-depth knowledge and streamlined workflows to improve team performance.<br><br>
+                    • Successfully transferred expertise gained during overseas training to the team in India, conducting detailed training sessions and fostering capability development to enhance operational efficiency.<br>
+                </div></div>
+                <div class = "vertical">
+                    <div class ="vertical-title">
+                        <B>Functional System Analyst (2009 -2018) </B>
+                    </div>
+                
+                <div class = "vertical-desc">
+                    	• Coordinated and coached Test Analysts in configuring and testing the technology platform, ensuring adherence to project standards and alignment with technical specifications. Designed and executed test plans, including unit, integration, regression, and acceptance tests, while incorporating updates to address feedback and optimize test coverage.<br><br>
+                        • Assisted in deploying or migrating system updates to production environments, ensuring minimal disruption. Analyzed and debugged issues/defects in the system, identifying root causes in test data,test plans, or configurations, and implemented corrective actions to restore optimal performance.<br><br>
+                        • Created and maintained comprehensive Standard Operating Procedures (SOPs) to streamline testing processes and enhance consistency. Validated configurations to ensure accuracy, compliance with requirements, and no negative impact on existing provisions, safeguarding system integrity.
+  
+
+                </div></div>
+                
+
+                <div class = "vertical">
+                    <div class ="vertical-title">
+                       <b> Senior Business Analyst (2018 -2020) </b>
+                    </div>
+                
+                <div class = "vertical-desc">
+• Conducted in-depth analysis of business and functional requirements, translating them into detailed Test Strategies, Test Plans, Test Scenarios, and Test Cases. Prepared test estimates and ensured alignment with project objectives to facilitate efficient and comprehensive testing processes.<br><br>
+• Collaborated with the development team to define and coordinate specific testing requirements. Performed various phases of testing, including System, Integration, Functional, Ad-hoc, ICAT/ECAT,and Regression testing, ensuring end-to-end test coverage and delivery of high-quality results.<br><br>
+• Monitored and tracked customer requirement changes, updating test cases and ensuring traceability throughout the testing lifecycle. Worked both independently and collaboratively on multidisciplinary projects, ensuring consistency and alignment with project deliverables.
+</div></div>
+            
+
+                <div class = "vertical">
+                    <div class ="vertical-title">
+                        <b>Lead Business Analyst (2020 -2023) </b>
+                    </div>
+                
+                <div class = "vertical-desc">
+                  • Analyzed business and functional requirements to identify the scope of testing, prepared test estimates, and developed comprehensive Test Strategies, Test Plans, Test Scenarios, and Detailed Test Cases.<Br> <br>
+                  • Applied system changes using organizational tools to address defects and implement change orders, ensuring seamless functionality and improved user experience<br><br>
+                  • Collaborated with the development team to define specific testing requirements, performed System,Integration, Functional, Ad-hoc, ICAT/ECAT, and Regression testing, ensuring comprehensive testcoverage.<br><br>
+                  • Monitored and tracked changes in customer requirements, updating test cases accordingly tomaintain accuracy and traceability throughout the project lifecycle.<br><br>
+                  •Created detailed SOPs for team processes, secured client approvals, and ensured adherence to standardized practices across all testing activities.<br>
+
+                </div>
+
+      
+                </div>
+            </section>
+
+            <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+            <hr>
+            <section class ="skillsSection" id="thirdSection">
+                <span class = "blue"><b>Expertise</b></span>
+                <h1>Technical Skills </h1>
+
+                <table class = "skillsTable">
+                    <tr>
+                        <td>Manual Testing</td>
+                        <td>Automation Testing(Selenium)</td>
+                        <td>SQL</td>
+                        <td>Jira</td>
+                    </tr>
+                    <tr>
+                        <td>Service Now</td>
+                        <td>Basic SAS, HTML and CSS</td>
+                        <td>Root Casue Analysis</td>
+                        <td>Sharepoint</td>
+                    </tr>
+                    <tr>
+                        <td>Confluence</td>
+                        <td>Requirement Gathering</td>
+                        <td>Requirement Analysis</td>
+                        <td>Requiremnt Documentation</td>
+                    </tr>
+                    <tr>
+                        <td>Requirement Traceability</td>
+                        <td>Impact Analysis</td>
+                        <td>User Stories</td>
+                        <td>Process Flow Diagrams</td>
+                    </tr>
+                    <tr>
+                        <td>Web Testing</td>
+                        <td>Mobile Testing & GUI Testing</td>
+                        <td>Agile Methodology</td>
+                        <td>API Testing</td>
+                    </tr>
+                    </table></i>
+
+            </section>            
+<br>
+            <hr>
+            <section class ="projectSection", id="fourthSection">
+                <span class = "blue"><b>Projects</b></span>
+                <h1>My Professional Journey with Projects </h1>
+
+                <table class = "projectsTable">
+                    <tr>
+                        <td><b><font color = 'red'><h3><i>U.S. Health & Welfare Benefits Administration</i></h3></font></b>
+                            During my tenure in the U.S. Health & Welfare Insurance domain, I had the opportunity to work simultaneously with multiple enterprise clients including <b><font color = 'red'>AECOM, Amentum, T-Mobile, and UPS</font></b>. Each client had unique business rules, eligibility criteria, and benefits structures, which required careful analysis, discussion, and configuration tailored to their individual needs.<br><br>
+
+A significant part of my daily work involved understanding client requirements in depth, conducting requirement clarification discussions, and translating business expectations into system configurations. Since I was working in the insurance and employee benefits domain, accuracy was critical — even a small error could directly impact employee coverage, payroll deductions, or retirement contributions.<br><br>
+
+I worked with large-scale databases containing hundreds of thousands of participant records. Using SQL and Excel, I validated data, performed reconciliations, and ensured correct mapping between payroll, insurance carriers, and internal systems. My role required thorough validation of web portals and GUI-based platforms to ensure that every participant-facing function worked flawlessly.<br><br>
+
+The systems I worked on supported various real-life benefit events and process flows, such as:
+
+Leave of Absence and Return from Leave
+
+Payroll integration and deductions
+
+Retirement and fund coverage elections
+
+Insurance carrier integrations
+
+Single Sign-On (SSO) authentication
+IVR (Interactive Voice Response) testing
+
+
+Direct Debit and payment processing
+
+Open Enrollment lifecycle events
+
+From a technical perspective, I was involved in configuration, testing, automation, and deployment activities. I worked with tools such as in-house configuration platforms, Thunderhead for PCS document generation, SAS for batch job automation (using SAS and SQL), Selenium for automation testing, and Jenkins for deployments. I also performed database testing across mainframe systems and web-based platforms including Upoint and Liferay.<br><br>
+
+What made this experience particularly challenging — and rewarding — was managing multiple clients simultaneously while ensuring that each configuration, deployment, and test cycle met strict quality standards. The environment demanded strong analytical thinking, precision, and ownership, especially when handling sensitive health and insurance data.
+
+This experience strengthened my expertise in requirement analysis, system validation, large-scale data handling, and end-to-end benefits lifecycle management within enterprise-grade platforms.  <br><br>
+
+I have worked through so many projects i.e. Moving all the data from one platform to different plaform, New client acquisitions, Employee Payroll and DBP payments are processed perfectly, Annual Enrollment and so on.
+
+
+
+                           </td>
+                           
+                         
+                        </tr>
+
+                        
+                        </table> 
+
+
+                    
+        </section>            
+            
+    </main>
+<script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+<script>
+var typed = new Typed('#element', {
+strings: ['Business Analyst', 'QA Engineer', 'Web Designer' ],
+typeSpeed: 50,
+});
+</script>
+    </body>
+    
+
+</body>
+</html>
